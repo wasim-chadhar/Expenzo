@@ -1,0 +1,38 @@
+/* Base button */
+.btn {
+  padding: 10px 20px;
+  border-radius: 8px;
+  border: none;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-family: inherit;
+}
+
+/* Primary button: blue to black */
+.btn-primary {
+  background: linear-gradient(90deg, #3b82f6, #000000); /* Blue (#3b82f6) to Black (#000000) */
+  color: #ffffff;
+}
+
+.btn-primary:hover {
+  background: linear-gradient(90deg, #2563eb, #111827); /* Darker blue to dark gray for hover */
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(59, 130, 246, 0.4);
+}
+
+/* Secondary button: transparent with blue-black border */
+.btn-secondary {
+  background: transparent;
+  border: 2px solid;
+  border-image-slice: 1;
+  border-image-source: linear-gradient(90deg, #3b82f6, #000000);
+  color: #111827;
+}
+
+.btn-secondary:hover {
+  background: linear-gradient(90deg, #3b82f6, #000000);
+  color: #ffffff;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(59, 130, 246, 0.3);
+}

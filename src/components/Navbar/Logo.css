@@ -1,0 +1,17 @@
+/* Logo.css */
+.logo {
+  font-size: 1.5rem;          /* Bigger font for visibility */
+  font-weight: bold;           /* Make it stand out */
+  color: #000;                 /* Base color */
+  text-decoration: none;       /* Remove underline from Link */
+  cursor: pointer;             /* Show hand cursor on hover */
+  transition: color 0.3s ease, transform 0.2s ease;
+}
+
+.logo:hover {
+background: linear-gradient(90deg, #3b82f6, #000000);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: #1e90ff;             /* Change color on hover */
+  transform: scale(1.05);     /* Slight zoom effect */
+}

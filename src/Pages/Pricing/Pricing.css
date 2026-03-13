@@ -1,0 +1,89 @@
+.pricing-container {
+  padding: 60px 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.pricing-title {
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+  color: #111827;
+}
+
+.pricing-intro {
+  font-size: 1.1rem;
+  color: #6b7280;
+  margin-bottom: 50px;
+}
+
+.pricing-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+}
+
+.pricing-card {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 40px 20px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.pricing-card:hover {
+  transform: translateY(-8px) scale(1.02);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+}
+
+.plan-name {
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+  color: #111827;
+}
+
+.plan-price {
+  font-size: 1.8rem;
+  margin-bottom: 20px;
+  color: #000000;
+  font-weight: bold;
+}
+
+.plan-features {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 30px;
+}
+
+.plan-features li {
+  font-size: 1rem;
+  color: #6b7280;
+  margin-bottom: 10px;
+}
+
+.plan-cta {
+  display: inline-block;
+  background-color: #000000;
+  color: #ffffff;
+  padding: 12px 28px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: background-color 0.3s ease;
+}
+
+.plan-cta:hover {
+  background-color: #333333;
+}
+
+/* Highlight Professional Plan */
+.pricing-card:nth-child(2) {
+  border: 2px solid #000000;
+  transform: scale(1.05);
+}
+
+@media (max-width: 768px) {
+  .pricing-container {
+    padding: 40px 15px;
+  }
+}

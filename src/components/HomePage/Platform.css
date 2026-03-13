@@ -1,0 +1,22 @@
+.platform {
+  background: #f9fafb;
+  padding: 100px 20px;
+}
+
+.platform h2 {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.platform-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+.platform-card {
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  border: 1px solid #e5e7eb;
+}

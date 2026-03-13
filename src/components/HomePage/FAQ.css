@@ -1,0 +1,18 @@
+.faq {
+  background: #f9fafb;
+  padding: 100px 20px;
+}
+
+.faq h2 {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.faq-item {
+  max-width: 700px;
+  margin: 20px auto;
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  border: 1px solid #e5e7eb;
+}
